@@ -1,0 +1,9 @@
+game/.godot/
+build/
+_reference/
+*.blend1
+*.blend2
+native/bin/
+native/godot-cpp/
+.vs/
+__pycache__/

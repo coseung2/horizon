@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "horizon-web", "runtimeExecutable": "python", "runtimeArgs": ["tools/serve-web.py", "8060"], "port": 8060 }
+  ]
+}
